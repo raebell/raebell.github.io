@@ -178,7 +178,7 @@ body.content{ /*background stuff for non-index pages*/
 /* ABOUT ME PAGE STYLE  */
 
  h1{text-align: center;}
- 
+ h2{text-align: center;}
  .row{
     display:flex
     }
